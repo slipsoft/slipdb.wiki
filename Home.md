@@ -4,6 +4,6 @@
 
 ## Refs
 
-- SQL parser: https://github.com/JSQLParser/JSqlParser
+- Java SQL parser: https://github.com/JSQLParser/JSqlParser
 - Cassandra (NoSQL extremely perfomant db) shema: https://stackoverflow.com/questions/25098451/cql3-each-row-to-have-its-own-schema
 
