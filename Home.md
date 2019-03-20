@@ -9,3 +9,11 @@
 3.  Elasticsearch API: [GET](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-uri-request.html) | [Body Query DSL](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-filter-context.html)
 4. [Schemaless MySQL (useful to  understand how RDBMS work)](https://medium.com/@kousiknath/mysql-key-value-store-a-schema-less-approach-6d243a3cee5b)
 
+### Autres
+
+-   CI setup articles:
+    - [medium: GitHub + Travis + jaCoCo + coveralls](
+https://medium.com/@swhp/save-your-time-and-life-with-continuous-integration-bf755988ca13)
+    -   [dzone: GitHub + Travis + jaCoCo + codecov](https://dzone.com/articles/travis-ci-tutorial-java-projects)
+    -   [lorenzobettini: GitHub + Travis + jaCoCo + coveralls](http://www.lorenzobettini.it/2017/02/jacoco-code-coverage-and-report-of-multiple-eclipse-plug-in-projects/)
+    -   [coveralls maven plugin doc](https://github.com/trautonen/coveralls-maven-plugin)
