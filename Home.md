@@ -1,6 +1,8 @@
 ## Dev links
 
 -   [Pad public de développement de l'API](https://bimestriel.framapad.org/p/api-slipdb)
+-   [coveralls maven plugin doc](https://github.com/trautonen/coveralls-maven-plugin)
+-   [Doc RestEasy client api](https://docs.jboss.org/resteasy/docs/3.0.6.Final/userguide/html/RESTEasy_Client_Framework.html)
 
 ## Refs
 
@@ -13,9 +15,8 @@
 
 ### Autres
 
--   CI setup articles:
+-   CI setup articles (juste pour retrouver les liens facilement):
     - [medium: GitHub + Travis + jaCoCo + coveralls](
 https://medium.com/@swhp/save-your-time-and-life-with-continuous-integration-bf755988ca13)
     -   [dzone: GitHub + Travis + jaCoCo + codecov](https://dzone.com/articles/travis-ci-tutorial-java-projects)
     -   [lorenzobettini: GitHub + Travis + jaCoCo + coveralls](http://www.lorenzobettini.it/2017/02/jacoco-code-coverage-and-report-of-multiple-eclipse-plug-in-projects/)
-    -   [coveralls maven plugin doc](https://github.com/trautonen/coveralls-maven-plugin)
