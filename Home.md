@@ -12,6 +12,7 @@
 2.  [Schema de Cassandra](https://stackoverflow.com/questions/25098451/cql3-each-row-to-have-its-own-schema), un moteur de base de donnée distribuée extremmement performant. Comme notre futur moteur, cassandra ne peut pas faire de where sur une colonne non indexée.
 3.  Elasticsearch API: [GET](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-uri-request.html) | [Body Query DSL](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-filter-context.html)
 4.  [Schemaless MySQL (useful to  understand how RDBMS work)](https://medium.com/@kousiknath/mysql-key-value-store-a-schema-less-approach-6d243a3cee5b)
+5.  [how does a bitmap index work](http://richardstartin.uk/how-a-bitmap-index-works/)
 
 ### Autres
 
